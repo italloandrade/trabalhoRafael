@@ -3,7 +3,7 @@ function mensagemValor() {
 }
 
 function mensagemMoeda() {
-    return 'Será convertidopara USD ou EUR? ';
+    return 'Será convertido para USD ou EUR? ';
 }
 
 module.exports = {mensagemValor, mensagemMoeda};
